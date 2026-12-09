@@ -81,9 +81,8 @@ plt.show()
 ```
 
 ## Output:
-~~~
 <img width="467" height="105" alt="image" src="https://github.com/user-attachments/assets/18ae7dec-689a-45de-b301-bfa0da3f2dbf" />
 
-~~~
+
 ## Result:
 Thus the program to implement the the Logistic Regression Model to Predict the Placement Status of Student is written and verified using python programming.
